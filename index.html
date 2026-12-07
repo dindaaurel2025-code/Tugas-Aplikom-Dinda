@@ -1,96 +1,204 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portofolio Aplikasi Komputer - Danisa</title>
-<style>
-* { box-sizing: border-box; }
-body {
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #1e293b;
-    margin: 0;
-}
-header {
-    background: linear-gradient(135deg, #172554, #2563eb);
-    color: white;
-    text-align: center;
-    padding: 55px 20px;
-}
-main {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 18px;
-}
-.card {
-    background: white;
-    padding: 24px;
-    border-radius: 14px;
-    box-shadow: 0 4px 15px #0000000d;
-    transition: transform .2s;
-}
-.card:hover { transform: translateY(-5px); }
-h2 { font-size: 19px; }
-a {
-    display: inline-block;
-    background: #2563eb;
-    color: white;
-    padding: 10px 18px;
-    border-radius: 8px;
-    text-decoration: none;
-}
-a:hover { background: #1e40af; }
-footer {
-    text-align: center;
-    padding: 30px;
-    color: #64748b;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Aplikom - Dinda Aurel Lestari</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: linear-gradient(135deg, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 15px 0;
+        }
+
+        header p {
+            line-height: 1.7;
+            color: #dbeafe;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .profile {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px #00000009;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px #00000009;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px #00000015;
+        }
+
+        .week {
+            color: #2563eb;
+            background: #eff6ff;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        a.button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        a.button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 30px;
+            line-height: 1.7;
+        }
+    </style>
 </head>
+
 <body>
+
 <header>
-    <h1>Portofolio Aplikasi Komputer</h1>
-    <p>Danisa Dwi Ramadani</p>
+    <p>PORTOFOLIO AKADEMIK</p>
+    <h1>Tugas Aplikasi Komputer</h1>
+    <h2>Dinda Aurel Lestari</h2>
     <p>Matematika S1 | Universitas Negeri Yogyakarta</p>
 </header>
 
 <main>
-    <h1>Kumpulan Tugas EMT</h1>
-    <div class="grid" id="tugas"></div>
+
+    <section class="profile">
+        <h2>Tentang Portofolio</h2>
+        <p>
+            Website ini berisi kumpulan tugas mata kuliah
+            Aplikasi Komputer yang dikerjakan menggunakan
+            Euler Math Toolbox (EMT), LaTeX, dan Markdown.
+        </p>
+        <p><strong>Nama:</strong> Dinda Aurel Lestari</p>
+        <p><strong>NIM:</strong> 25030630116</p>
+        <p><strong>Program Studi:</strong> Matematika S1</p>
+        <p><strong>Universitas:</strong> Universitas Negeri Yogyakarta</p>
+    </section>
+
+    <h2>Daftar Tugas Perkuliahan</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <span class="week">Pekan 2</span>
+            <h3>Pengenalan EMT</h3>
+            <p>Dasar penggunaan Euler Math Toolbox dan perhitungan matematika.</p>
+            <a class="button" href="./TugasAplikom2Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 3–4</span>
+            <h3>Aljabar</h3>
+            <p>Persamaan, pertidaksamaan, matriks, vektor, dan operasi aljabar.</p>
+            <a class="button" href="./TugasAplikom3Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 5–6</span>
+            <h3>Plot 2D</h3>
+            <p>Visualisasi fungsi matematika dalam grafik dua dimensi.</p>
+            <a class="button" href="./TugasAplikom4Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 7–8</span>
+            <h3>Plot 3D</h3>
+            <p>Visualisasi kurva dan permukaan matematika tiga dimensi.</p>
+            <a class="button" href="./TugasAplikom5Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 9–10</span>
+            <h3>Kalkulus</h3>
+            <p>Limit, turunan, integral, barisan, dan deret matematika.</p>
+            <a class="button" href="./TugasAplikom6Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 11–12</span>
+            <h3>Geometri</h3>
+            <p>Perhitungan dan visualisasi berbagai objek geometri analitik.</p>
+            <a class="button" href="./TugasAplikom7Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+        <article class="card">
+            <span class="week">Pekan 13–14</span>
+            <h3>Statistika</h3>
+            <p>Pengolahan data, analisis statistik, dan penyajian grafik.</p>
+            <a class="button" href="./TugasAplikom8Dinda25030630116.pdf" target="_blank" rel="noopener">Buka PDF</a>
+        </article>
+
+    </div>
+
+    <section style="text-align:center; padding:30px 0;">
+        <a class="button" href="https://github.com/dindaaurel2025-code/Tugas-Aplikom-Dinda">
+            Lihat Repository GitHub
+        </a>
+    </section>
+
 </main>
 
 <footer>
-    Portofolio Tugas Akhir Aplikasi Komputer
+    <strong>Dinda Aurel Lestari</strong>
+    <p>Portofolio Aplikasi Komputer<br>
+    Matematika S1 — Universitas Negeri Yogyakarta</p>
+    <p>Copyright &copy; 2026</p>
 </footer>
 
-<script>
-const materi = [
-    "Pengenalan Euler Math Toolbox",
-    "Aljabar",
-    "Grafik Dua Dimensi (2D)",
-    "Grafik Tiga Dimensi (3D)",
-    "Kalkulus",
-    "Geometri",
-    "Statistika"
-];
-
-document.getElementById("tugas").innerHTML =
-    materi.map((judul, i) => `
-        <div class="card">
-            <small>TUGAS ${i + 1}</small>
-            <h2>${judul}</h2>
-            <a href="./TugasAplikom${i + 2}Danisa25030630115.pdf"
-               target="_blank" rel="noopener">
-               Lihat Tugas PDF
-            </a>
-        </div>
-    `).join("");
-</script>
 </body>
 </html>
